@@ -1,5 +1,12 @@
 # Retail Market PH: data and policy checklist
 
+> **Update 10 Dec 2026 (v4):** items 3 and 4 are largely resolved: 81 captive rates now come from the newest URR filing (see `RATES_UPDATE_REPORT.md`). Still open: MORESCO I, NORSAMELCO and SCPC have no usable filing, and 23 entries have no URR folder (NGCP-Luz/Vis/Min, LEZ, MEZ-Cebu, MECO, AFAB, DLPC, ILPI, BEZ, FITUI, ISELCO II, NORDECO, SURNECO, CLI, MEZ-Luzon, FBPC, ZAMSURECO I, BCEZ, CEZ, CLARK ELEC, FPSC, ZAMCELCO). Item 7, Phase II wording: fixed; it now cites the SC Decision of 2 March 2021 (G.R. Nos. 228588, 229143 & 229453).
+>
+> **New items to check:**
+> - The new rates are the *average basic generation cost* in each filing, which is not necessarily the generation charge on the customer's bill. Some filings may report costs inclusive of VAT; check a few (e.g. MERALCO ₱9.7137, VECO ₱6.9005, Oct 2026) against the published generation charge.
+> - Pulse figures (PEMC) and directory figures (ERC MOS memo) count end-users differently: 3,049 vs 2,692 CREM end-users in Aug 2026. Both are labelled in the app.
+> - Retail WAPs (₱5.8300 CREM, ₱6.1200 GEOP) are still from the ERC July 2026 report, older than the Oct 2026 captive rates. Update when the next MOS memo arrives.
+
 Generated 14 Nov 2026 from `data.js`. Things to verify against the MOS memo (MOS202600124319) and the URR filings. The app runs these same checks itself (tap the ⚡ button), and each one disappears once the data is fixed.
 
 ## 1. Totals that disagree

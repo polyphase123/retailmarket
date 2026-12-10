@@ -326,7 +326,7 @@
       badge: "done",
       status: "Implemented",
       stats: phaseStats("p1_1mw_above"),
-      desc: "Inaugural commercial launch of retail open access across interconnected Luzon, Visayas, and Mindanao WESM networks."
+      desc: "Retail competition opened on 26 June 2013 in Luzon and Visayas for end-users of 1 MW and above. Mindanao followed after the WESM began operating there."
     },
     {
       phase: "Phase II (2016)",
@@ -335,7 +335,7 @@
       badge: "done",
       status: "Implemented",
       stats: phaseStats("p2_750_999kw"),
-      desc: "Supreme Court permanent injunction affirmed customer choice as strictly voluntary, with right to remain captive."
+      desc: "Threshold lowered to 750 kW. In its 2 March 2021 Decision (G.R. Nos. 228588, 229143 & 229453) the Supreme Court voided the ERC resolutions that made switching mandatory and directed the ERC to issue rules for DOE DC2017-12-0013 and DC2017-12-0014, under which contestable customers may choose to stay captive."
     },
     {
       phase: "Phase III (2021)",
@@ -353,7 +353,7 @@
       badge: "active",
       status: "Active (100 kW Unified)",
       stats: phaseStats("p4_100_499kw"),
-      desc: "Standardized under ERC Res. 22 (S. 2025). Enables branch banks, boutique hotels, and restaurants to contract retail power."
+      desc: "In force since 26 June 2026 under ERC Res. No. 22, s. 2025, as amended. Opens retail supply to branch banks, hotels, restaurants and similar mid-size users."
     }
   ];
 
@@ -1579,7 +1579,9 @@
       if (el.calcKwDisplay) el.calcKwDisplay.textContent = `${kw} kW`;
 
       let isEligible = kw >= 100;
-      let isUpcoming = kw >= 50 && kw < 100;
+      let isUpcoming = kw < 100;
+      // Year the customer's own demand becomes contestable on the roadmap path
+      const eligibleFrom = kw >= 100 ? null : kw >= 50 ? "2027" : kw >= 30 ? "2030" : "2031";
       let verdictTitle = "";
       let verdictSub = "";
       let icon = "✓";
@@ -1600,21 +1602,26 @@
         verdictSub = mode === "geop" ? "100% Green Choice (GEOP) or CREM Retail." : "Unrestricted bilateral retail contracts.";
       } else if (kw >= 750) {
         verdictTitle = "Phase II Large Commercial (750–999 kW)";
-        verdictSub = "Voluntary open access choice under SC ruling.";
+        verdictSub = "Contestable since 2016. Switching is voluntary; you may stay with the DU.";
       } else if (kw >= 500) {
         verdictTitle = "Phase III Medium Commercial (500–749 kW)";
-        verdictSub = "Fully contestable · Freely switch between RES.";
+        verdictSub = "Contestable since 2021 (ERC Res. No. 12, s. 2020, as amended). Free to choose and switch suppliers.";
       } else if (kw >= 100) {
-        verdictTitle = "Phase IV Standardized (100–499 kW)";
-        verdictSub = "Active threshold under ERC Res. 22 (2025).";
+        verdictTitle = "Contestable at 100–499 kW";
+        verdictSub = "Eligible since 26 June 2026 (ERC Res. No. 22, s. 2025, as amended).";
       } else if (kw >= 50) {
-        verdictTitle = "Proposed Wave (50–99 kW)";
-        verdictSub = "Roadmap Year 1 (2027) · Eligible to pool now under RAP.";
+        verdictTitle = "Eligible from 2027 (50 kW step)";
+        verdictSub = "Roadmap Year 1. Until then you can pool demand with others under retail aggregation (RAP tab).";
+        icon = "!";
+        bannerClass += " upcoming";
+      } else if (kw >= 30) {
+        verdictTitle = "Eligible from 2030 (30 kW step)";
+        verdictSub = "Roadmap Year 4, subject to the Year 3 readiness review. Retail aggregation is open now (RAP tab).";
         icon = "!";
         bannerClass += " upcoming";
       } else {
-        verdictTitle = "Captive Consumer (<50 kW)";
-        verdictSub = "Regulated tariff · Switch to RAP tab to pool demand.";
+        verdictTitle = "Captive until 2031 (all end-users)";
+        verdictSub = "The roadmap opens choice to every end-user in 2031. Until then the DU's regulated rate applies; aggregation is the only route (RAP tab).";
         icon = "–";
         bannerClass += " captive";
       }
@@ -1642,7 +1649,7 @@
         el.calcMonthlySub.textContent = canSwitch
           ? `vs. ${du?.acronym} captive rate (₱${duBaseRate.toFixed(4)})`
           : isUpcoming
-            ? `Not yet eligible · would be ${signedPeso(monthlySavings)}/mo if the 50 kW threshold takes effect`
+            ? `Not yet eligible · would be ${signedPeso(monthlySavings)}/mo from ${eligibleFrom} at today's prices`
             : "Not eligible to switch individually";
       }
       if (el.calcAnnualSavings) {

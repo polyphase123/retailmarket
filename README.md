@@ -1,4 +1,6 @@
 # RetailMarket PH — Apple Minimalist Mobile Application
+> **v4 (10 Dec 2026):** captive rates refreshed from the monthly URR filings (`tools/update_rates.py`), a new **Pulse** tab with monthly PEMC market statistics, and a roadmap-aligned threshold simulator (100 → 50 → 30 kW → all). See `CHANGELOG.md`.
+>
 > **v2 (14 Nov 2026):** see `CHANGELOG.md` for what changed and `DATA_CHECKLIST.md` for data and policy items to verify. Tap the ⚡ button in the app for live data checks.
 **Strictly On-Grid (WESM Interconnected) · Zero API Errors · 60fps Native Feel**
 
@@ -10,7 +12,7 @@ Built with an authentic smartphone viewport (**395px × 844px iPhone standard** 
 
 ## 1. Core Architectural Pillars
 
-### 📱 1. Apple-Style Native Bottom Navigation (4 Core Views)
+### 📱 1. Bottom navigation (6 views: Map, Pulse, Directory, Calculator, Suppliers, FAQ)
 - **🗺️ Map View**:
   - Fullscreen interactive map with ESRI Light Gray Base & Reference.
   - Luminous 12px dot pins (🔵 Blue for CREM, 🟢 Green for GEOP, 🟠 Amber halo for RAP).
@@ -58,3 +60,12 @@ Built with an authentic smartphone viewport (**395px × 844px iPhone standard** 
 - `data.js` & `data.json` — 107 on-grid utility dataset and national market aggregates.
 - `faq_data.js` & `faq_data.json` — 501 guide questions, section titles, and tags.
 - `vendor/leaflet.js` & `vendor/leaflet.css` — Bundled Leaflet library.
+- `insights_data.js` — monthly PEMC retail statistics and roadmap figures (waterfall, carve-outs, scenarios). Edit by hand when a new MRMS report arrives.
+- `pulse.js` — the Pulse view.
+- `tools/update_rates.py` — refreshes captive rates from `21 URR Filings/urr_year_markdown` and writes `changes.js` and `RATES_UPDATE_REPORT.md`.
+
+## Monthly update routine
+1. Back up `data.js` and `data.json` (copy them into `3. Working Files`).
+2. Run `python3 tools/update_rates.py --dry-run`, review `RATES_UPDATE_REPORT.md`, then run it again without `--dry-run`. Run it on the pre-update `data.js`, or the "before" column shows last run's rates.
+3. Copy the new MRMS figures into the `pulse` block of `insights_data.js`.
+4. Bump `VERSION` in `sw.js`.

@@ -240,6 +240,21 @@
     <!-- ======================================================================
          VIEW 2: DIRECTORY & LEADERBOARD (107 DUs)
          ====================================================================== -->
+    <!-- ======================================================================
+         VIEW: MARKET PULSE (monthly retail market statistics, roadmap status)
+         ====================================================================== -->
+    <section class="app-view" id="viewPulse">
+      <div class="view-header">
+        <div class="view-title-row">
+          <div>
+            <div class="view-title">Market pulse</div>
+            <div class="view-sub" id="pulseSub">Retail electricity market, August 2026 (PEMC monthly statistics)</div>
+          </div>
+        </div>
+      </div>
+      <div class="view-scroll-content pulse" id="pulseContainer"></div>
+    </section>
+
     <section class="app-view" id="viewDirectory">
       <div class="view-header">
         <div class="view-title-row">
@@ -476,12 +491,16 @@
   </main>
 
   <!-- ========================================================================
-       APPLE-STYLE BOTTOM NAVIGATION TAB BAR (5 CORE TABS)
+       BOTTOM NAVIGATION TAB BAR (6 TABS)
        ======================================================================== -->
   <nav class="bottom-nav-bar">
     <button class="nav-tab active" data-view="viewMap">
       <span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></span>
       <span class="nav-label">Map</span>
+    </button>
+    <button class="nav-tab" data-view="viewPulse">
+      <span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></span>
+      <span class="nav-label">Pulse</span>
     </button>
     <button class="nav-tab" data-view="viewDirectory">
       <span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span>
@@ -627,7 +646,10 @@
 <!-- Roadmap impact, trends, map additions and guide (tools/build_extras.py) -->
 <script src="extras.js"></script>
 
-<!-- Latest-filing comparison (tools/update_check.py); optional -->
+<!-- Market pulse and roadmap insight data (hand-entered, see sources inside) -->
+<script src="insights_data.js"></script>
+
+<!-- Captive rate update log (tools/update_rates.py); optional -->
 <script src="changes.js"></script>
 
 <!-- Clean Mobile Application Logic -->
@@ -635,6 +657,9 @@
 
 <!-- Feature layer: simulator, whole bill, market structure, sharing, guide, languages -->
 <script src="features.js"></script>
+
+<!-- Market pulse view -->
+<script src="pulse.js"></script>
 
 </body>
 </html>

@@ -1,8 +1,8 @@
 // RetailMarket PH offline cache. Bump VERSION whenever app files change.
-const VERSION = "rmph-v3-2026-11-14";
+const VERSION = "rmph-v4-2026-12-10";
 const SHELL = [
   "./", "./index.html", "./style.css", "./app.js", "./features.js", "./data.js", "./faq_data.js",
-  "./extras.js", "./changes.js", "./manifest.webmanifest", "./vendor/leaflet.js", "./vendor/leaflet.css",
+  "./extras.js", "./changes.js", "./insights_data.js", "./pulse.js", "./manifest.webmanifest", "./vendor/leaflet.js", "./vendor/leaflet.css",
   "./vendor/fonts/archivo-latin-wdth-normal.woff2", "./vendor/fonts/archivo-latin-ext-wdth-normal.woff2",
   "./icons/icon-192.png", "./icons/icon-512.png",
 ];

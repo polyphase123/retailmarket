@@ -8,6 +8,7 @@
   "use strict";
 
   const X = window.RETAIL_MARKET_EXTRAS || {};
+  const RI = (window.RETAIL_MARKET_INSIGHTS || {}).roadmap || {};
   const CH = window.RETAIL_MARKET_CHANGES || null;
   let A = null; // RMApp, set on ready
 
@@ -143,10 +144,22 @@
      ====================================================================== */
   const SIM = { kw: 50, takeup: 100, grid: "all", q: "", showAll: false };
   let simActive = false;
-  const STEP_KW = [100, 75, 50, 20, 10];
+  const STEP_KW = [100, 75, 50, 30, 20, 10];
+  const PATH = RI.path || [{ kw: 100, year: "2026", label: "100 kW" }, { kw: 50, year: "2027–29", label: "50 kW" }, { kw: 30, year: "2030", label: "30 kW" }, { kw: 10, year: "2031", label: "All" }];
+  const MODEL_ONLY = RI.model_only || [75, 20];
+  // Per-utility values at 30 kW: the workbook's national 30 kW figure is a straight-line
+  // interpolation two-thirds of the way from 50 kW to 20 kW, so the same is done per utility.
+  function duStep(v, kw) {
+    const s = v.steps?.[String(kw)];
+    if (s || kw !== 30) return s;
+    const a = v.steps?.["50"], b = v.steps?.["20"];
+    if (!a || !b) return null;
+    const w = 2 / 3, mix = (k) => a[k] + (b[k] - a[k]) * w;
+    return { stranded_mw: mix("stranded_mw"), exposure_php: mix("exposure_php"), hike_php_kwh: mix("hike_php_kwh"), loss_pct: mix("loss_pct"), interpolated: true };
+  }
 
   function nationalAt(kw, takeup) {
-    const step = (X.national?.steps || []).find((s) => s.kw === kw);
+    const step = (X.national?.steps || []).find((s) => s.kw === kw) || (kw === 30 ? RI.national_30kw : null);
     if (!step) return null;
     const sens = (X.sensitivity || []).find((s) => s.kw === kw);
     const tk = sens?.takeup?.[String(takeup)];
@@ -167,7 +180,7 @@
     const appDus = new Map((A.RD.dus || []).map((d) => [d.acronym, d]));
     return Object.entries(X.impact || {})
       .map(([acr, v]) => {
-        const s = v.steps?.[String(kw)];
+        const s = duStep(v, kw);
         if (!s) return null;
         const du = appDus.get(acr);
         return {
@@ -180,6 +193,51 @@
       .filter((r) => SIM.grid === "all" || r.region === SIM.grid)
       .filter((r) => !SIM.q || r.acr.toLowerCase().includes(SIM.q) || (r.du?.name || "").toLowerCase().includes(SIM.q))
       .sort((a, b) => b.php - a.php);
+  }
+
+
+  /* Carve-outs, the 50 kW mitigation waterfall and the 2027–2031 outlook (workbook Sheet 14) */
+  function waterfallSvg(W0) {
+    const steps = W0.steps;
+    const Wd = 360, rowH = 26, L = 150, R = 54, H = steps.length * rowH + 6;
+    const max = steps[0].value;
+    const x = (v) => L + (v / max) * (Wd - L - R);
+    let run = 0, out = "";
+    steps.forEach((s, i) => {
+      const y = 4 + i * rowH;
+      let a, b, cls;
+      if (s.kind === "total") { a = 0; b = s.value; run = s.value; cls = i === 0 ? "wf-gross" : "wf-res"; }
+      else { a = run + s.value; b = run; run = a; cls = "wf-cut"; }
+      out += `<text x="${L - 6}" y="${y + 15}" text-anchor="end" class="wf-l">${esc(s.short || s.label)}<title>${esc(s.label)}</title></text>`;
+      out += `<rect x="${x(a)}" y="${y + 4}" width="${Math.max(2, x(b) - x(a))}" height="${rowH - 10}" rx="3" class="${cls}"/>`;
+      out += `<text x="${x(b) + 4}" y="${y + 15}" class="wf-v">${s.kind === "total" ? "" : "−"}₱${fmt(Math.abs(s.value), 2)}B</text>`;
+    });
+    return `<svg viewBox="0 0 ${Wd} ${H}" class="wf-svg" role="img" aria-label="${esc(W0.title)}">${out}</svg>`;
+  }
+
+  function outlookHtml() {
+    if (!RI.cumulative) return "";
+    const C = RI.carveout || {}, E = RI.expiry || {}, WF = RI.waterfall_50kw;
+    const gross = { 100: 38.34, 50: 56.01, 10: 77.06 };
+    const carveRows = Object.entries(C.pro_rata || {}).sort((a, b) => b[0] - a[0]).map(([kw, v]) =>
+      `<tr ${+kw === SIM.kw ? 'class="on"' : ""}><td>${kw === "10" ? "All (10 kW)" : kw + " kW"}</td><td class="num">₱${fmt(gross[kw], 2)}B</td><td class="num">₱${fmt(v, 2)}B</td><td class="num">−${fmt((1 - v / gross[kw]) * 100, 1)}%</td></tr>`).join("");
+    return `
+      <div class="outlook">
+        ${SIM.kw === 50 && WF ? `
+        <div class="sim-label" style="margin-top:16px;">${esc(WF.title)}</div>
+        ${waterfallSvg(WF)}
+        <div class="sim-foot">${WF.steps.filter((x) => x.short && x.short !== x.label).map((x) => `${esc(x.short.replace("*", ""))}: ${esc(x.label)}`).join(". ")}. *Illustrative take-up.<br>Residual if it all fell on captive load: <b>+₱${fmt(WF.steps[WF.steps.length - 1].hike, 4)}/kWh</b>. ${esc(WF.mctc)}</div>` : ""}
+
+        <div class="sim-label" style="margin-top:16px;">Carve-out clauses (full take-up)</div>
+        <table class="sim-table carve"><thead><tr><th>Threshold</th><th class="num">Gross</th><th class="num">Pro-rata carve-out</th><th class="num">Relief</th></tr></thead><tbody>${carveRows}</tbody></table>
+        <div class="sim-foot">${fmt(C.protected_mw, 2)} MW (${fmt(C.protected_pct, 2)}%) of on-grid PSA capacity is presumed to carry a carve-out clause, ${fmt(C.meralco_protected_mw, 2)} MW of it Meralco's post-2019 CSP contracts. Upper bound at 100 kW, if Meralco shifts all its stranded load onto those contracts: ₱${fmt(C.full_shift_100, 2)}B nationally. Cooperatives hold very little protected capacity. ${esc(C.note || "")}</div>
+
+        <div class="sim-label" style="margin-top:16px;">2027–2031 exposure scenarios <small>(₱B a year)</small></div>
+        <table class="sim-table cum"><thead><tr><th>Scenario</th>${RI.cumulative.columns.map((c) => `<th class="num">${esc(c)}</th>`).join("")}</tr></thead><tbody>
+          ${RI.cumulative.rows.map((r) => `<tr class="${r.central ? "on" : ""}"><td>${esc(r.label)}</td>${r.v.map((v) => `<td class="num">${fmt(v, 2)}</td>`).join("")}<td class="num">${r.pct === null ? "—" : fmt(r.pct, 2) + "%"}</td></tr>`).join("")}
+        </tbody></table>
+        <div class="sim-foot">Contract expiries carry most of the relief: ${fmt(E.wave_2027_mw, 2)} MW (${fmt(E.wave_2027_pct, 2)}% of on-grid PSA capacity) expires in 2027, ${fmt(E.wave_2027_meralco_mw, 2)} MW of it Meralco's. After that little expires before the mid-2030s: by end-2031 only ${fmt(E.expired_by_2031_pct, 2)}% of 2025 capacity has run off, against ${fmt(E.eligible_2031_pct, 2)}% of energy free to switch (Mindanao: ${fmt(E.mindanao_expired_by_2031_pct, 1)}%). ${esc(RI.concentration || "")} Source: ${esc(RI.source || "")}.</div>
+      </div>`;
   }
 
   function renderSimulator() {
@@ -197,9 +255,10 @@
       <div class="sim">
         <div class="sim-controls">
           <div class="sim-label">${t("sim_threshold")}</div>
-          <div class="sim-chips" role="radiogroup">
-            ${STEP_KW.map((kw) => `<button class="sim-chip ${kw === SIM.kw ? "active" : ""}" role="radio" aria-checked="${kw === SIM.kw}" data-kw="${kw}">${kw} kW</button>`).join("")}
+          <div class="sim-chips sim-path" role="radiogroup" aria-label="Roadmap path">
+            ${PATH.map((p) => `<button class="sim-chip path ${p.kw === SIM.kw ? "active" : ""}" role="radio" aria-checked="${p.kw === SIM.kw}" data-kw="${p.kw}"><b>${esc(p.label)}</b><span>${esc(p.year)}</span></button>`).join("")}
           </div>
+          <div class="sim-model">Model steps, not on the roadmap: ${MODEL_ONLY.map((kw) => `<button class="sim-chip mini ${kw === SIM.kw ? "active" : ""}" data-kw="${kw}">${kw} kW</button>`).join(" ")}</div>
           <div class="sim-status">${esc(n.step.status)}</div>
 
           <div class="sim-label" style="margin-top:12px;">${t("sim_takeup")} <b>${SIM.takeup}%</b></div>
@@ -210,7 +269,7 @@
         <div class="sim-national">
           <div class="sim-kpi"><div class="sim-kpi-l">${t("sim_exposure")}</div><div class="sim-kpi-v">₱${fmt(n.php_b, 2)}<small>B</small></div></div>
           <div class="sim-kpi"><div class="sim-kpi-l">${t("sim_stranded")}</div><div class="sim-kpi-v">${fmt(n.mw)}<small> MW</small></div></div>
-          <div class="sim-kpi"><div class="sim-kpi-l">${t("sim_hike")}</div><div class="sim-kpi-v">${n.hikeApprox ? "≈" : ""}₱${fmt(n.hike, 2)}<small>/kWh</small></div></div>
+          <div class="sim-kpi"><div class="sim-kpi-l">${t("sim_hike")}</div><div class="sim-kpi-v">${n.hikeApprox ? "≈" : ""}₱${fmt(n.hike, 4)}<small>/kWh</small></div></div>
           <div class="sim-kpi"><div class="sim-kpi-l">${t("sim_migrated")}</div><div class="sim-kpi-v">${fmt(n.gwh)}<small> GWh</small></div></div>
           ${newly !== null ? `<div class="sim-kpi wide"><div class="sim-kpi-l">${t("sim_new")}</div><div class="sim-kpi-v">${fmt(newly)}<small> end-users · ${fmt(newlyMw)} MW</small></div></div>` : ""}
         </div>
@@ -239,12 +298,13 @@
                   ${!r.du ? `<div class="sim-sub">Not in the retail data</div>` : ""}</td>
                 <td class="num">${fmt(r.php / 1e6, 1)}</td>
                 <td class="num">${fmt(r.mw, 1)}</td>
-                <td class="num">${fmt(r.hike, 2)}</td>
+                <td class="num">${fmt(r.hike, 4)}</td>
               </tr>`).join("")}
           </tbody>
         </table>
         ${rows.length > 12 ? `<button class="sim-more" id="simMore">${SIM.showAll ? "Show top 12" : `Show all ${rows.length}`}</button>` : ""}
-        <div class="sim-foot">₱/kWh is the workbook's added cost for the utility's remaining residential captive customers. Tap a row to open the utility on the map.</div>
+        <div class="sim-foot">₱/kWh is the workbook's added cost for the utility's remaining captive customers.${SIM.kw === 30 ? " Utility figures at 30 kW are interpolated two-thirds of the way from 50 kW to 20 kW, as the workbook does nationally." : ""} Tap a row to open the utility on the map.</div>
+        ${outlookHtml()}
       </div>`;
 
     $$(".sim-chip", box).forEach((b) => b.addEventListener("click", () => { SIM.kw = +b.dataset.kw; renderSimulator(); }));
@@ -325,7 +385,7 @@
           ${card("RAP", p0.rap_wap, p1.rap_wap, "/kWh", 2, "₱")}
         </div>
         <div class="tr-band">2025 ranges as reported: CREM ₱${P.crem[0]}–${P.crem[1]}, GEOP ₱${P.geop[0]}–${P.geop[1]}, against a DU average of ₱${P.du_avg_bill[0]}–${P.du_avg_bill[1]}/kWh. Estimated CREM customer savings in 2025: ₱${P.crem_savings_2025_php_b}B. Source: ${esc(P.source)}.</div>
-        <div class="sim-foot">${esc(T.note)} Sources: ${T.periods.map((p) => `${esc(p.label)}: ${esc(p.source)}`).join("; ")}. The Q1 2026 figures predate the 100 kW threshold.</div>
+        <div class="sim-foot">${esc(T.note)} Sources: ${T.periods.map((p) => `${esc(p.label)}: ${esc(p.source)}`).join("; ")}. The Q1 2026 figures predate the 100 kW threshold. Monthly figures from PEMC are in the <b>Pulse</b> tab.</div>
       </div>`;
   }
 
@@ -725,16 +785,25 @@
      7. WHAT CHANGED (from tools/update_check.py)
      ====================================================================== */
   function changesHtml() {
-    if (!CH) return `<div class="notes-text">Run <code>tools/update_check.py</code> after each new URR or MOS release to see what changed here.</div>`;
+    if (!CH) return `<div class="notes-text">Run <code>tools/update_rates.py</code> after each new batch of URR filings to update captive rates and see what changed here.</div>`;
+    const top = CH.rate_changes.slice(0, 15);
+    if (CH.applied) {
+      const up = CH.rate_changes.filter((c) => c.delta > 0).length;
+      return `
+      <div class="notes-text">On ${esc(CH.generated)} captive rates were updated from the monthly URR filings for <b>${CH.rate_changes.length}</b> utilities (${up} up, ${CH.rate_changes.length - up} down). Each rate is the ${esc(CH.basis || "average generation cost")} for the newest month that passes the checks: at least 90% of kWh carries a cost, and the result is between ₱2.50 and ₱16.00/kWh. Other cost adjustments (DAA, NSS, true-ups) are left out because they swing month to month; the figure with them is shown on each utility card.</div>
+      <table class="chg-table">
+        <thead><tr><th>Utility</th><th class="num">Before</th><th class="num">Now</th><th class="num">Change</th></tr></thead>
+        <tbody>${top.map((c) => `<tr class="${c.check ? "flag" : ""}"><td>${esc(c.acronym)}<div class="sim-sub">${esc(c.old_month || "")} → ${esc(c.new_month)}</div></td><td class="num">₱${c.old_rate.toFixed(4)}</td><td class="num">₱${c.new_rate.toFixed(4)}</td><td class="num">${c.pct > 0 ? "+" : ""}${c.pct}%</td></tr>`).join("")}</tbody>
+      </table>
+      <div class="notes-text" style="color:var(--ink-3);">Largest moves first; shaded rows moved more than 25%, mostly because the old rate was a year or more out of date. The full list is in RATES_UPDATE_REPORT.md. Kept at the old rate (no usable filing): ${esc((CH.unmatched || []).join(", ") || "none")}.</div>`;
+    }
     const flagged = CH.rate_changes.filter((c) => c.check);
-    const top = CH.rate_changes.slice(0, 12);
     return `
-      <div class="notes-text">Captive rates in the app compared with <b>${esc(CH.urr_source.replace(/^\d+_|\.md$/g, "").replace(/_/g, " ").toLowerCase())}</b> (${esc(CH.urr_month)}), checked ${esc(CH.generated)}. ${CH.rate_changes.length} utilities matched; ${flagged.length} moved more than 25%, which usually means a reporting problem in the filing rather than a real change. Nothing has been overwritten.</div>
+      <div class="notes-text">Captive rates in the app compared with <b>${esc(CH.urr_source.replace(/^\d+_|\.md$/g, "").replace(/_/g, " ").toLowerCase())}</b> (${esc(CH.urr_month)}), checked ${esc(CH.generated)}. ${CH.rate_changes.length} utilities matched; ${flagged.length} moved more than 25%. Nothing has been overwritten.</div>
       <table class="chg-table">
         <thead><tr><th>Utility</th><th class="num">In app</th><th class="num">${esc(CH.urr_month)}</th><th class="num">Change</th></tr></thead>
-        <tbody>${top.map((c) => `<tr class="${c.check ? "flag" : ""}"><td>${esc(c.acronym)}</td><td class="num">₱${c.old_rate.toFixed(2)}</td><td class="num">₱${c.new_rate.toFixed(2)}</td><td class="num">${c.pct > 0 ? "+" : ""}${c.pct}%</td></tr>`).join("")}</tbody>
-      </table>
-      <div class="notes-text" style="color:#66728a;">Largest moves first. The full list is in CHANGES_REPORT.md.${CH.data_changes?.length ? ` ${CH.data_changes.length} totals changed since the previous data file.` : ""}</div>`;
+        <tbody>${top.map((c) => `<tr class="${c.check ? "flag" : ""}"><td>${esc(c.acronym)}</td><td class="num">₱${c.old_rate.toFixed(4)}</td><td class="num">₱${c.new_rate.toFixed(4)}</td><td class="num">${c.pct > 0 ? "+" : ""}${c.pct}%</td></tr>`).join("")}</tbody>
+      </table>`;
   }
 
   function setupDataNotes() {
@@ -752,7 +821,7 @@
           ${lang !== "en" ? `<div class="notes-text" style="margin-top:6px;color:#66728a;">${esc(t("lang_note"))} Data labels, the 501 FAQ answers and figures stay in English.</div>` : ""}
         </div>
         <div class="notes-section">
-          <div class="notes-heading">What changed</div>
+          <div class="notes-heading">Captive rate update</div>
           ${changesHtml()}
         </div>
         <div class="notes-section">
@@ -779,7 +848,10 @@
     if (ov) {
       $("#xDuLatest")?.remove();
       const chg = CH?.rate_changes?.find((c) => c.acronym === du.acronym);
-      if (chg) {
+      if (chg && CH.applied) {
+        ov.insertAdjacentHTML("beforeend", `<div class="drawer-section" id="xDuLatest"><div class="drawer-heading">Captive rate, updated ${esc(CH.generated)}</div>
+          <div class="notes-text">₱${chg.new_rate.toFixed(4)}/kWh from the ${esc(chg.new_month)} URR filing (basic generation cost ÷ kWh purchased). Previously ₱${chg.old_rate.toFixed(4)} (${esc(chg.old_month || "")}), ${chg.pct > 0 ? "+" : ""}${chg.pct}%. Including other cost adjustments the month averaged ₱${(chg.new_rate_adj ?? chg.new_rate).toFixed(4)}/kWh.</div></div>`);
+      } else if (chg) {
         ov.insertAdjacentHTML("beforeend", `<div class="drawer-section" id="xDuLatest"><div class="drawer-heading">Newest URR filing</div>
           <div class="notes-text">${esc(chg.new_month)}: ₱${chg.new_rate.toFixed(4)}/kWh against ₱${chg.old_rate.toFixed(4)} in the app (${chg.pct > 0 ? "+" : ""}${chg.pct}%).${chg.check ? " That's a move of more than 25%; check the filing before relying on it." : ""}</div></div>`);
       }
@@ -791,8 +863,8 @@
       if (v) {
         ph.insertAdjacentHTML("beforeend", `<div class="drawer-section" id="xDuExposure"><div class="drawer-heading">Roadmap exposure</div>
           <table class="mini-table"><thead><tr><th>Threshold</th><th class="num">Idle MW</th><th class="num">₱M / yr</th><th class="num">₱/kWh</th></tr></thead><tbody>
-          ${STEP_KW.map((kw) => { const s = v.steps[String(kw)]; return `<tr><td>${kw} kW</td><td class="num">${fmt(s.stranded_mw, 1)}</td><td class="num">${fmt(s.exposure_php / 1e6, 1)}</td><td class="num">${fmt(s.hike_php_kwh, 2)}</td></tr>`; }).join("")}
-          </tbody></table><div class="sim-foot">Full take-up stress values from the impairment workbook. Risk level: ${esc(v.risk || "—")}.</div></div>`);
+          ${PATH.map((p) => p.kw).concat(MODEL_ONLY).sort((a, b) => b - a).map((kw) => { const s = duStep(v, kw); if (!s) return ""; const onPath = PATH.some((p) => p.kw === kw); return `<tr class="${onPath ? "" : "model"}"><td>${kw} kW${s.interpolated ? "*" : ""}${onPath ? "" : " <small>model</small>"}</td><td class="num">${fmt(s.stranded_mw, 1)}</td><td class="num">${fmt(s.exposure_php / 1e6, 1)}</td><td class="num">${fmt(s.hike_php_kwh, 4)}</td></tr>`; }).join("")}
+          </tbody></table><div class="sim-foot">Full take-up stress values from the impairment workbook. *30 kW interpolated between 50 and 20 kW. Risk level: ${esc(v.risk || "—")}.</div></div>`);
       }
     }
   }

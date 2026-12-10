@@ -1,3 +1,35 @@
+## v4 (10 Dec 2026)
+
+**Captive rates from the URR filings**
+- 81 of the 107 utilities now use their newest usable monthly URR filing (mostly Oct 2026) instead of rates dating back to 2025. New tool: `tools/update_rates.py`.
+- Rate = basic generation cost ÷ kWh purchased, all sources, from the *Breakdown of Generation Charge* sheet in `21 URR Filings/urr_year_markdown`. Other cost adjustments (DAA, NSS, true-ups) are kept out because they swing 20–40% from month to month. The figure with them is shown on each utility card.
+- A month is skipped if less than 90% of its kWh carries a cost or the rate is outside ₱2.50–₱16.00/kWh. MORESCO I, NORSAMELCO and SCPC keep their old rate (no kWh in their filings). 23 entries have no URR folder (NGCP points, economic zones, some PDUs).
+- National, Luzon, Visayas and Mindanao captive averages are recomputed, kWh-weighted: national ₱8.2584/kWh (was ₱6.8450).
+- The old values are kept in `base_rate_prev` and `urr_month_prev`. Full list: `RATES_UPDATE_REPORT.md`. Backup of v3: `3. Working Files/_backup_v3_before_v4`.
+
+**New Pulse tab** (`pulse.js`, `insights_data.js`)
+- Monthly retail market statistics from PEMC (MAD-MRMS-26-08, Aug 2026): registered end-users, energy, prices, savings, new registrations and switches, each with the change on the month.
+- Roadmap status: days since 100 kW took effect, the four roadmap steps, and the 50–99 kW customers next in line.
+- Charts: monthly consumption 2025 vs 2026; switches per month against contracts expiring; end-users by demand band (the 100–499 kW band grew from 104 to 135 in its second month).
+- By grid and by sector, supplier counts, market concentration, retail aggregation, a generation price ladder (captive vs CREM vs GEOP vs spot) and the largest captive rate moves.
+- CREM and GEOP views.
+
+**Threshold simulator follows the roadmap**
+- Chips now follow the roadmap path: 100 kW (2026), 50 kW (2027–29), 30 kW (2030), All (2031). 75 and 20 kW stay available as model steps.
+- 30 kW added: ₱62.11B, 4,146.79 MW, +₱1.4382/kWh at full take-up, with take-up scenarios. Utility figures at 30 kW are interpolated two-thirds of the way from 50 to 20 kW, the same way the workbook does it nationally.
+- New: the 2027 mitigation waterfall at 50 kW (₱56.01B → ₱4.98B), the carve-out readings (pro-rata and full-shift), the 2027–2031 exposure scenarios and the contract expiry facts.
+- Captive tariff effects shown to four decimals everywhere, including the utility card.
+
+**Calculator and wording**
+- Below 100 kW the verdict now gives the year you become eligible: 50–99 kW in 2027, 30–49 kW in 2030, below 30 kW in 2031.
+- Phase I and Phase II history corrected. Phase II now cites the Supreme Court's 2 March 2021 Decision (G.R. Nos. 228588, 229143 & 229453), not an "injunction".
+- Resolutions are cited "as amended".
+
+**Other**
+- The "What changed" panel shows the rate update (before, now, month used). The offline cache version is bumped and includes the new files.
+
+---
+
 ## v2 changes (14 Nov 2026)
 
 **Savings calculator**

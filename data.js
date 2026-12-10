@@ -353,7 +353,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 6626,
       "captive_p5_mw": 469.19,
       "rank": "1",
-      "base_rate": "₱7.3300",
+      "base_rate": "₱9.7137",
       "archetype": "Mega-Metropolitan (Meralco)",
       "top_suppliers": [
         {
@@ -776,14 +776,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Section 10 Meralco CSP TOR Pro-Rata Contestability Carve-Out. Capacity fee reduces pro-rata as contestable customers migrate to retail choice."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.4513,
         "avg_rate": 4.5255,
         "genmix_pct": 19.9,
         "annual_kwh": 5656998138,
         "annual_cost": 25600679188.54
-      }
+      },
+      "base_rate_prev": "₱7.3300",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 3033143126,
+      "base_rate_with_adj": "₱10.1412",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (24 sources, 100.1% of kWh costed)"
     },
     {
       "id": "veco",
@@ -818,7 +823,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 622,
       "captive_p5_mw": 44.4,
       "rank": "2",
-      "base_rate": "₱5.7052",
+      "base_rate": "₱6.9005",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -894,14 +899,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 6.4651,
         "avg_rate": 4.4213,
         "genmix_pct": 41.6,
         "annual_kwh": 1160070271,
         "annual_cost": 5129011830.48
-      }
+      },
+      "base_rate_prev": "₱5.7052",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 251765587,
+      "base_rate_with_adj": "₱8.0749",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cepalco",
@@ -936,7 +946,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 210,
       "captive_p5_mw": 14.62,
       "rank": "4",
-      "base_rate": "₱6.6124",
+      "base_rate": "₱8.4513",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -1169,14 +1179,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "July 2026",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 6.3789,
         "avg_rate": 2.145,
         "genmix_pct": 10.4,
         "annual_kwh": 13903040,
         "annual_cost": 29822019.52
-      }
+      },
+      "base_rate_prev": "₱6.6124",
+      "urr_month_prev": "July 2026",
+      "urr_kwh": 87027299,
+      "base_rate_with_adj": "₱7.9192",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (11 sources, 120.9% of kWh costed)"
     },
     {
       "id": "batelec-ii",
@@ -1211,7 +1226,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 258,
       "captive_p5_mw": 18.21,
       "rank": "9",
-      "base_rate": "₱3.5309",
+      "base_rate": "₱5.9094",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -1300,14 +1315,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Aug 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.9764,
         "avg_rate": 2.888,
         "genmix_pct": 38.5,
         "annual_kwh": 504669837.8235,
         "annual_cost": 1457482734.75
-      }
+      },
+      "base_rate_prev": "₱3.5309",
+      "urr_month_prev": "Aug 2025",
+      "urr_kwh": 118648727,
+      "base_rate_with_adj": "₱6.0079",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "ngcp-luz",
@@ -1418,7 +1438,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "26",
-      "base_rate": "₱3.7991",
+      "base_rate": "₱4.4093",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -1489,14 +1509,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.3421,
         "avg_rate": 3.9825,
         "genmix_pct": 27.3,
         "annual_kwh": 94106948,
         "annual_cost": 374776739.57
-      }
+      },
+      "base_rate_prev": "₱3.7991",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 30976652,
+      "base_rate_with_adj": "₱4.5071",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 101.7% of kWh costed)"
     },
     {
       "id": "lez",
@@ -1607,7 +1632,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "8",
-      "base_rate": "₱4.9904",
+      "base_rate": "₱7.6340",
       "archetype": "On-Grid Utility",
       "top_suppliers": [
         {
@@ -1714,14 +1739,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.9967,
         "avg_rate": 4.9967,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱4.9904",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 60555306,
+      "base_rate_with_adj": "₱7.3686",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (8 sources, 100.0% of kWh costed)"
     },
     {
       "id": "nepc",
@@ -1756,7 +1786,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 254,
       "captive_p5_mw": 18.0,
       "rank": "7",
-      "base_rate": "₱7.1710",
+      "base_rate": "₱7.3440",
       "archetype": "On-Grid Utility",
       "top_suppliers": [
         {
@@ -1863,14 +1893,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.9967,
         "avg_rate": 4.9967,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱7.1710",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 96121942,
+      "base_rate_with_adj": "₱7.9446",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "penelco",
@@ -1905,7 +1940,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 129,
       "captive_p5_mw": 9.1,
       "rank": "34",
-      "base_rate": "₱5.3795",
+      "base_rate": "₱6.8241",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -1994,14 +2029,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.6965,
         "avg_rate": 4.6823,
         "genmix_pct": 14.8,
         "annual_kwh": 132889470.0,
         "annual_cost": 622233717.26
-      }
+      },
+      "base_rate_prev": "₱5.3795",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 69945333,
+      "base_rate_with_adj": "₱6.8442",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (8 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cebeco-i",
@@ -2036,7 +2076,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "72",
-      "base_rate": "₱4.7768",
+      "base_rate": "₱5.2349",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -2161,14 +2201,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.9549,
         "avg_rate": 3.9877,
         "genmix_pct": 67.1,
         "annual_kwh": 197907015.99,
         "annual_cost": 789185226.49
-      }
+      },
+      "base_rate_prev": "₱4.7768",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 34747813,
+      "base_rate_with_adj": "₱8.6207",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "sez",
@@ -2203,7 +2248,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 105,
       "captive_p5_mw": 7.34,
       "rank": "48",
-      "base_rate": "₱4.5111",
+      "base_rate": "₱5.1860",
       "archetype": "On-Grid Utility",
       "top_suppliers": [
         {
@@ -2292,14 +2337,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱4.5111",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 14956678,
+      "base_rate_with_adj": "₱5.1860",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 99.4% of kWh costed)"
     },
     {
       "id": "mez-cebu",
@@ -2410,7 +2460,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "11",
-      "base_rate": "₱5.5617",
+      "base_rate": "₱7.1447",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -2517,14 +2567,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Aug 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 1.2642,
         "avg_rate": 4.3987,
         "genmix_pct": 19.6,
         "annual_kwh": 34008480,
         "annual_cost": 149592693.96
-      }
+      },
+      "base_rate_prev": "₱5.5617",
+      "urr_month_prev": "Aug 2025",
+      "urr_kwh": 58598297,
+      "base_rate_with_adj": "₱7.1447",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 105.9% of kWh costed)"
     },
     {
       "id": "meco",
@@ -2654,7 +2709,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 92,
       "captive_p5_mw": 6.59,
       "rank": "25",
-      "base_rate": "₱5.9866",
+      "base_rate": "₱5.7724",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -2725,14 +2780,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Nov 2025",
       "wesm_data": {
         "latest_rate": 3.8948,
         "avg_rate": 4.4718,
         "genmix_pct": 33.6,
         "annual_kwh": 84955476,
         "annual_cost": 379907480.58
-      }
+      },
+      "base_rate_prev": "₱5.9866",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 35564475,
+      "base_rate_with_adj": "₱5.7472",
+      "rate_source": "URR Nov 2025, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "panelco-iii",
@@ -2767,7 +2827,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "27",
-      "base_rate": "₱5.0985",
+      "base_rate": "₱7.2448",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -2874,14 +2934,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Aug 2026",
       "wesm_data": {
         "latest_rate": 1.1658,
         "avg_rate": 4.4419,
         "genmix_pct": 13.4,
         "annual_kwh": 46679470,
         "annual_cost": 207347712.9
-      }
+      },
+      "base_rate_prev": "₱5.0985",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 55083100,
+      "base_rate_with_adj": "₱7.1524",
+      "rate_source": "URR Aug 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cebeco-ii",
@@ -2916,7 +2981,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "52",
-      "base_rate": "₱6.0100",
+      "base_rate": "₱8.5975",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -3023,14 +3088,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.55,
         "avg_rate": 4.8073,
         "genmix_pct": 29.3,
         "annual_kwh": 97008083,
         "annual_cost": 466348520.42
-      }
+      },
+      "base_rate_prev": "₱6.0100",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 36226972,
+      "base_rate_with_adj": "₱8.6297",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "batelec-i",
@@ -3065,7 +3135,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 120,
       "captive_p5_mw": 1.87,
       "rank": "14",
-      "base_rate": "₱5.5691",
+      "base_rate": "₱7.0756",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -3136,14 +3206,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 18.866,
         "avg_rate": 5.6666,
         "genmix_pct": 10.4,
         "annual_kwh": 55739515,
         "annual_cost": 315856021.89
-      }
+      },
+      "base_rate_prev": "₱5.5691",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 51918182,
+      "base_rate_with_adj": "₱6.9991",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "tarelco-i",
@@ -3178,7 +3253,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 153,
       "captive_p5_mw": 12.22,
       "rank": "30",
-      "base_rate": "₱4.0010",
+      "base_rate": "₱7.1061",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -3375,14 +3450,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.4123,
         "avg_rate": 3.7785,
         "genmix_pct": 32.3,
         "annual_kwh": 118606790.0,
         "annual_cost": 448155805.55
-      }
+      },
+      "base_rate_prev": "₱4.0010",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 44660287,
+      "base_rate_with_adj": "₱7.1061",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "tarelco-ii",
@@ -3417,7 +3497,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 83,
       "captive_p5_mw": 5.94,
       "rank": "28",
-      "base_rate": "₱5.2441",
+      "base_rate": "₱6.9119",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -3542,14 +3622,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.8617,
         "avg_rate": 4.7727,
         "genmix_pct": 25.5,
         "annual_kwh": 91641763,
         "annual_cost": 437377499.96999997
-      }
+      },
+      "base_rate_prev": "₱5.2441",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 38509000,
+      "base_rate_with_adj": "₱6.8647",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "aleco",
@@ -3584,7 +3669,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 75,
       "captive_p5_mw": 5.71,
       "rank": "47",
-      "base_rate": "₱4.3629",
+      "base_rate": "₱7.3011",
       "archetype": "On-Grid Utility",
       "top_suppliers": [
         {
@@ -3673,14 +3758,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Jul 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱4.3629",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 78626462,
+      "base_rate_with_adj": "₱7.2688",
+      "rate_source": "URR Jul 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "aec",
@@ -3715,7 +3805,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 159,
       "captive_p5_mw": 11.16,
       "rank": "5",
-      "base_rate": "₱6.0325",
+      "base_rate": "₱7.1899",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -3822,14 +3912,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.003,
         "avg_rate": 4.5224,
         "genmix_pct": 28.7,
         "annual_kwh": 245127090,
         "annual_cost": 1108573820.67
-      }
+      },
+      "base_rate_prev": "₱6.0325",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 68394824,
+      "base_rate_with_adj": "₱7.1366",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (8 sources, 100.0% of kWh costed)"
     },
     {
       "id": "pelco-ii",
@@ -3864,7 +3959,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 148,
       "captive_p5_mw": 10.11,
       "rank": "13",
-      "base_rate": "₱5.9532",
+      "base_rate": "₱5.8761",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -3953,14 +4048,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.3704,
         "avg_rate": 5.0391,
         "genmix_pct": 21.0,
         "annual_kwh": 135652849,
         "annual_cost": 683571424.37
-      }
+      },
+      "base_rate_prev": "₱5.9532",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 80722113,
+      "base_rate_with_adj": "₱5.9070",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "capelco",
@@ -3995,7 +4095,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "22",
-      "base_rate": "₱6.4441",
+      "base_rate": "₱9.9888",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -4120,14 +4220,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 7.1026,
         "avg_rate": 5.8953,
         "genmix_pct": 29.8,
         "annual_kwh": 106419840,
         "annual_cost": 627373808.77
-      }
+      },
+      "base_rate_prev": "₱6.4441",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 32058776,
+      "base_rate_with_adj": "₱9.7981",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "ileco-i",
@@ -4162,7 +4267,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 50,
       "captive_p5_mw": 3.6,
       "rank": "19",
-      "base_rate": "₱6.3542",
+      "base_rate": "₱10.0182",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -4269,14 +4374,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Nov 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 6.1743,
         "avg_rate": 6.1778,
         "genmix_pct": 27.1,
         "annual_kwh": 135157640,
         "annual_cost": 834974468.47
-      }
+      },
+      "base_rate_prev": "₱6.3542",
+      "urr_month_prev": "Nov 2025",
+      "urr_kwh": 41684395,
+      "base_rate_with_adj": "₱9.9875",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "leyeco-v",
@@ -4311,7 +4421,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 57,
       "captive_p5_mw": 4.09,
       "rank": "24",
-      "base_rate": "₱6.7643",
+      "base_rate": "₱8.7957",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -4490,14 +4600,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 15.8476,
         "avg_rate": 18.6496,
         "genmix_pct": 11.8,
         "annual_kwh": 21309590,
         "annual_cost": 397415899.23
-      }
+      },
+      "base_rate_prev": "₱6.7643",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 30164056,
+      "base_rate_with_adj": "₱8.8294",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 104.4% of kWh costed)"
     },
     {
       "id": "celcor",
@@ -4532,7 +4647,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 40,
       "captive_p5_mw": 2.72,
       "rank": "17",
-      "base_rate": "₱5.7604",
+      "base_rate": "₱4.0804",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -4621,14 +4736,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "April 2026",
+      "urr_month": "Apr 2026",
       "wesm_data": {
         "latest_rate": 3.6896,
         "avg_rate": 3.4955,
         "genmix_pct": 25.7,
         "annual_kwh": 88923880,
         "annual_cost": 310837204.77
-      }
+      },
+      "base_rate_prev": "₱5.7604",
+      "urr_month_prev": "April 2026",
+      "urr_kwh": 3707275,
+      "base_rate_with_adj": "₱4.0485",
+      "rate_source": "URR Apr 2026, Breakdown of Generation Charge (2 sources, 100.0% of kWh costed)"
     },
     {
       "id": "boheco-i",
@@ -4663,7 +4783,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 23,
       "captive_p5_mw": 1.76,
       "rank": "63",
-      "base_rate": "₱5.4077",
+      "base_rate": "₱6.4112",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -4752,14 +4872,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 18.5259,
         "avg_rate": 6.3827,
         "genmix_pct": 7.5,
         "annual_kwh": 22337090,
         "annual_cost": 142570765.76
-      }
+      },
+      "base_rate_prev": "₱5.4077",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 35523015,
+      "base_rate_with_adj": "₱6.4112",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "noreco-ii",
@@ -4794,7 +4919,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "18",
-      "base_rate": "₱5.9374",
+      "base_rate": "₱5.4180",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -4865,14 +4990,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 7.5325,
         "avg_rate": 5.2365,
         "genmix_pct": 33.3,
         "annual_kwh": 157657200,
         "annual_cost": 825579445.74
-      }
+      },
+      "base_rate_prev": "₱5.9374",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 48630978,
+      "base_rate_with_adj": "₱7.6873",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "samelco-i",
@@ -4907,7 +5037,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "108",
-      "base_rate": "₱5.4839",
+      "base_rate": "₱8.6659",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -5014,14 +5144,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 50.5067,
         "avg_rate": 5.9142,
         "genmix_pct": 34.4,
         "annual_kwh": 24391200.0,
         "annual_cost": 144253363.16
-      }
+      },
+      "base_rate_prev": "₱5.4839",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 10940777,
+      "base_rate_with_adj": "₱8.7010",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "decorp",
@@ -5056,7 +5191,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "20",
-      "base_rate": "₱4.9314",
+      "base_rate": "₱5.2158",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -5145,14 +5280,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Aug 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 3.9424,
         "avg_rate": 4.2351,
         "genmix_pct": 34.5,
         "annual_kwh": 120490610,
         "annual_cost": 510294641.75
-      }
+      },
+      "base_rate_prev": "₱4.9314",
+      "urr_month_prev": "Aug 2025",
+      "urr_kwh": 40750628,
+      "base_rate_with_adj": "₱5.2318",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "ngcp-vis",
@@ -5263,7 +5403,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "74",
-      "base_rate": "₱5.8846",
+      "base_rate": "₱9.5875",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -5316,14 +5456,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.826,
         "avg_rate": 4.8822,
         "genmix_pct": 30.8,
         "annual_kwh": 70968403,
         "annual_cost": 346479992.89
-      }
+      },
+      "base_rate_prev": "₱5.8846",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 21947779,
+      "base_rate_with_adj": "₱9.7628",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (3 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cagelco-i",
@@ -5358,7 +5503,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "45",
-      "base_rate": "₱5.8985",
+      "base_rate": "₱6.7527",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -5429,14 +5574,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.509,
         "avg_rate": 5.433,
         "genmix_pct": 17.0,
         "annual_kwh": 71113161.46,
         "annual_cost": 386358818.43
-      }
+      },
+      "base_rate_prev": "₱5.8985",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 41501672,
+      "base_rate_with_adj": "₱6.8521",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "dasureco",
@@ -5471,7 +5621,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 85,
       "captive_p5_mw": 6.18,
       "rank": "51",
-      "base_rate": "₱6.3595",
+      "base_rate": "₱8.0503",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -5632,14 +5782,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.1329,
         "avg_rate": 3.1491,
         "genmix_pct": 14.7,
         "annual_kwh": 47254920,
         "annual_cost": 148808392.56
-      }
+      },
+      "base_rate_prev": "₱6.3595",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 46775232,
+      "base_rate_with_adj": "₱8.0142",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (10 sources, 110.1% of kWh costed)"
     },
     {
       "id": "iselco-i",
@@ -5674,7 +5829,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "44",
-      "base_rate": "₱4.2194",
+      "base_rate": "₱6.8952",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -5763,14 +5918,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Aug 2026",
       "wesm_data": {
         "latest_rate": 3.6425,
         "avg_rate": 4.0195,
         "genmix_pct": 84.8,
         "annual_kwh": 547581910,
         "annual_cost": 2201009086.67
-      }
+      },
+      "base_rate_prev": "₱4.2194",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 68354159,
+      "base_rate_with_adj": "₱6.8952",
+      "rate_source": "URR Aug 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "afab",
@@ -5881,7 +6041,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 32,
       "captive_p5_mw": 2.81,
       "rank": "36",
-      "base_rate": "₱6.3495",
+      "base_rate": "₱7.9962",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -5970,14 +6130,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.5637,
         "avg_rate": 7.1505,
         "genmix_pct": 15.3,
         "annual_kwh": 30528110,
         "annual_cost": 218290341.62
-      }
+      },
+      "base_rate_prev": "₱6.3495",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 35831550,
+      "base_rate_with_adj": "₱5.8699",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "dlpc",
@@ -6305,7 +6470,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 20,
       "captive_p5_mw": 8.11,
       "rank": "67",
-      "base_rate": "₱2.9283",
+      "base_rate": "₱5.7574",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -6358,14 +6523,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "May 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.4579,
         "avg_rate": 2.5765,
         "genmix_pct": 89.6,
         "annual_kwh": 462323130,
         "annual_cost": 1191169885.203
-      }
+      },
+      "base_rate_prev": "₱2.9283",
+      "urr_month_prev": "May 2025",
+      "urr_kwh": 51025986,
+      "base_rate_with_adj": "₱5.7810",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "bez",
@@ -6476,7 +6646,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 104,
       "captive_p5_mw": 7.65,
       "rank": "38",
-      "base_rate": "₱6.4656",
+      "base_rate": "₱5.6900",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -6619,14 +6789,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "May 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 6.3682,
         "avg_rate": 3.1274,
         "genmix_pct": 0.0,
         "annual_kwh": 0,
         "annual_cost": 3886913.94
-      }
+      },
+      "base_rate_prev": "₱6.4656",
+      "urr_month_prev": "May 2026",
+      "urr_kwh": 54588738,
+      "base_rate_with_adj": "₱5.9480",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (10 sources, 101.8% of kWh costed)"
     },
     {
       "id": "fibeco",
@@ -6661,7 +6836,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "54",
-      "base_rate": "₱6.4452",
+      "base_rate": "₱7.2782",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -6822,14 +6997,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.571,
         "avg_rate": 4.6543,
         "genmix_pct": 10.9,
         "annual_kwh": 30890996,
         "annual_cost": 143777326.44
-      }
+      },
+      "base_rate_prev": "₱6.4452",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 29173029,
+      "base_rate_with_adj": "₱7.3002",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (9 sources, 112.8% of kWh costed)"
     },
     {
       "id": "moresco-i",
@@ -7031,7 +7211,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 26,
       "captive_p5_mw": 2.05,
       "rank": "15",
-      "base_rate": "₱5.2346",
+      "base_rate": "₱6.6633",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -7120,14 +7300,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Mar 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.8551,
         "avg_rate": 4.2673,
         "genmix_pct": 26.4,
         "annual_kwh": 163988290,
         "annual_cost": 699788507.8100001
-      }
+      },
+      "base_rate_prev": "₱5.2346",
+      "urr_month_prev": "Mar 2025",
+      "urr_kwh": 58212945,
+      "base_rate_with_adj": "₱6.6268",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "ileco-iii",
@@ -7162,7 +7347,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 14,
       "captive_p5_mw": 1.0,
       "rank": "35",
-      "base_rate": "₱6.2284",
+      "base_rate": "₱10.1952",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -7323,14 +7508,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 10.6911,
         "avg_rate": 5.8705,
         "genmix_pct": 32.3,
         "annual_kwh": 62944260,
         "annual_cost": 369513970.79
-      }
+      },
+      "base_rate_prev": "₱6.2284",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 17729401,
+      "base_rate_with_adj": "₱10.2342",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (9 sources, 100.0% of kWh costed)"
     },
     {
       "id": "pelco-i",
@@ -7365,7 +7555,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 29,
       "captive_p5_mw": 2.07,
       "rank": "23",
-      "base_rate": "₱4.5726",
+      "base_rate": "₱6.1058",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -7490,14 +7680,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.7181,
         "avg_rate": 4.0847,
         "genmix_pct": 66.4,
         "annual_kwh": 296625020,
         "annual_cost": 1211637511.48
-      }
+      },
+      "base_rate_prev": "₱4.5726",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 44223965,
+      "base_rate_with_adj": "₱6.1058",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (9 sources, 100.0% of kWh costed)"
     },
     {
       "id": "noneco",
@@ -7532,7 +7727,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "81",
-      "base_rate": "₱6.5579",
+      "base_rate": "₱7.6431",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -7621,14 +7816,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 6.7464,
         "avg_rate": 8.3997,
         "genmix_pct": 11.4,
         "annual_kwh": 23017073,
         "annual_cost": 193337640.88
-      }
+      },
+      "base_rate_prev": "₱6.5579",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 30513824,
+      "base_rate_with_adj": "₱7.6887",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "lueco",
@@ -7663,7 +7863,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "68",
-      "base_rate": "₱6.9944",
+      "base_rate": "₱5.3499",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -7716,14 +7916,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱6.9944",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 24018046,
+      "base_rate_with_adj": "₱5.4224",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (2 sources, 100.0% of kWh costed)"
     },
     {
       "id": "pelco-iii",
@@ -7758,7 +7963,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 13,
       "captive_p5_mw": 0.94,
       "rank": "32",
-      "base_rate": "₱6.7979",
+      "base_rate": "₱7.7530",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -7811,14 +8016,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱6.7979",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 22302651,
+      "base_rate_with_adj": "₱7.7530",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (2 sources, 100.0% of kWh costed)"
     },
     {
       "id": "akelco",
@@ -7853,7 +8063,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 40,
       "captive_p5_mw": 2.84,
       "rank": "16",
-      "base_rate": "₱6.8859",
+      "base_rate": "₱9.4975",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -7978,14 +8188,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 9.805,
         "avg_rate": 7.1286,
         "genmix_pct": 24.3,
         "annual_kwh": 114336790,
         "annual_cost": 815057379.6400001
-      }
+      },
+      "base_rate_prev": "₱6.8859",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 41014070,
+      "base_rate_with_adj": "₱8.3657",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "noceco",
@@ -8020,7 +8235,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "71",
-      "base_rate": "₱6.1336",
+      "base_rate": "₱9.0516",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -8127,14 +8342,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Apr 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.4902,
         "avg_rate": 5.7833,
         "genmix_pct": 24.0,
         "annual_kwh": 55743860,
         "annual_cost": 322384310.26
-      }
+      },
+      "base_rate_prev": "₱6.1336",
+      "urr_month_prev": "Apr 2025",
+      "urr_kwh": 37227330,
+      "base_rate_with_adj": "₱9.0516",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "buseco",
@@ -8169,7 +8389,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "66",
-      "base_rate": "₱5.3397",
+      "base_rate": "₱6.7805",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -8276,14 +8496,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.4796,
         "avg_rate": 2.9469,
         "genmix_pct": 19.2,
         "annual_kwh": 54853170,
         "annual_cost": 161647275.51
-      }
+      },
+      "base_rate_prev": "₱5.3397",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 22728210,
+      "base_rate_with_adj": "₱6.7755",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "moresco-ii",
@@ -8318,7 +8543,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 31,
       "captive_p5_mw": 2.14,
       "rank": "76",
-      "base_rate": "₱6.7570",
+      "base_rate": "₱7.3394",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -8371,14 +8596,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "May 2026",
       "wesm_data": {
         "latest_rate": 2.2715,
         "avg_rate": 7.7126,
         "genmix_pct": 3.0,
         "annual_kwh": 2091350,
         "annual_cost": 16129656.180000002
-      }
+      },
+      "base_rate_prev": "₱6.7570",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 15183008,
+      "base_rate_with_adj": "₱7.0783",
+      "rate_source": "URR May 2026, Breakdown of Generation Charge (3 sources, 103.2% of kWh costed)"
     },
     {
       "id": "fitui",
@@ -8489,7 +8719,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 102,
       "captive_p5_mw": 7.22,
       "rank": "58",
-      "base_rate": "₱6.0228",
+      "base_rate": "₱6.6647",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -8578,14 +8808,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 27.3846,
         "avg_rate": 6.0265,
         "genmix_pct": 19.1,
         "annual_kwh": 35745890,
         "annual_cost": 215421113.88
-      }
+      },
+      "base_rate_prev": "₱6.0228",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 40636548,
+      "base_rate_with_adj": "₱6.4430",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "iselco-ii",
@@ -8751,7 +8986,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "73",
-      "base_rate": "₱5.7584",
+      "base_rate": "₱7.1187",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -9200,14 +9435,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.8161,
         "avg_rate": 5.169,
         "genmix_pct": 17.2,
         "annual_kwh": 51306732,
         "annual_cost": 265204373.04999998
-      }
+      },
+      "base_rate_prev": "₱5.7584",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 31848850,
+      "base_rate_with_adj": "₱7.4865",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "boheco-ii",
@@ -9242,7 +9482,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 8,
       "captive_p5_mw": 0.53,
       "rank": "78",
-      "base_rate": "₱5.7209",
+      "base_rate": "₱6.5893",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -9313,14 +9553,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 32.5002,
         "avg_rate": 9.4089,
         "genmix_pct": 8.6,
         "annual_kwh": 19583610.0,
         "annual_cost": 184259831.17
-      }
+      },
+      "base_rate_prev": "₱5.7209",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 197659197,
+      "base_rate_with_adj": "₱6.5893",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "blci",
@@ -9355,7 +9600,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 4,
       "captive_p5_mw": 0.33,
       "rank": "37",
-      "base_rate": "₱5.5136",
+      "base_rate": "₱6.9188",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -9462,14 +9707,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 696.0562,
         "avg_rate": 6.8264,
         "genmix_pct": 23.8,
         "annual_kwh": 19730600,
         "annual_cost": 134689577.34
-      }
+      },
+      "base_rate_prev": "₱5.5136",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 15514920,
+      "base_rate_with_adj": "₱7.8607",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (3 sources, 100.0% of kWh costed)"
     },
     {
       "id": "ngcp-min",
@@ -9765,7 +10015,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 57,
       "captive_p5_mw": 4.02,
       "rank": "55",
-      "base_rate": "₱4.8958",
+      "base_rate": "₱7.3086",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -9890,14 +10140,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Nov 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.9416,
         "avg_rate": 3.9624,
         "genmix_pct": 57.1,
         "annual_kwh": 149868040,
         "annual_cost": 593842933.0699999
-      }
+      },
+      "base_rate_prev": "₱4.8958",
+      "urr_month_prev": "Nov 2025",
+      "urr_kwh": 35412254,
+      "base_rate_with_adj": "₱7.2753",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 120.8% of kWh costed)"
     },
     {
       "id": "surneco",
@@ -10157,7 +10412,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "89",
-      "base_rate": "₱5.4921",
+      "base_rate": "₱5.2653",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -10228,14 +10483,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 2.8046,
         "avg_rate": 4.2944,
         "genmix_pct": 21.7,
         "annual_kwh": 34130990,
         "annual_cost": 146570799.31
-      }
+      },
+      "base_rate_prev": "₱5.4921",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 17665380,
+      "base_rate_with_adj": "₱5.3192",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (2 sources, 100.0% of kWh costed)"
     },
     {
       "id": "mez-luzon",
@@ -10346,7 +10606,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 26,
       "captive_p5_mw": 1.97,
       "rank": "131",
-      "base_rate": "₱4.0654",
+      "base_rate": "₱7.0277",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -10399,14 +10659,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Oct 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.0476,
         "avg_rate": 4.0646,
         "genmix_pct": 99.8,
         "annual_kwh": 193100400,
         "annual_cost": 784880471.29
-      }
+      },
+      "base_rate_prev": "₱4.0654",
+      "urr_month_prev": "Oct 2025",
+      "urr_kwh": 28945180,
+      "base_rate_with_adj": "₱7.0773",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (2 sources, 100.0% of kWh costed)"
     },
     {
       "id": "oedc",
@@ -10441,7 +10706,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "88",
-      "base_rate": "₱6.6786",
+      "base_rate": "₱7.4268",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -10512,14 +10777,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jan 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.3876,
         "avg_rate": 3.4764,
         "genmix_pct": 49.4,
         "annual_kwh": 68450840,
         "annual_cost": 237960858.66
-      }
+      },
+      "base_rate_prev": "₱6.6786",
+      "urr_month_prev": "Jan 2025",
+      "urr_kwh": 19051472,
+      "base_rate_with_adj": "₱7.3294",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "aselco",
@@ -10554,7 +10824,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "65",
-      "base_rate": "₱6.0608",
+      "base_rate": "₱8.0233",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -10679,14 +10949,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 1.0448,
         "avg_rate": 3.8877,
         "genmix_pct": 15.2,
         "annual_kwh": 31537170.0,
         "annual_cost": 122606109.42999999
-      }
+      },
+      "base_rate_prev": "₱6.0608",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 27990308,
+      "base_rate_with_adj": "₱6.8416",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 111.6% of kWh costed)"
     },
     {
       "id": "moelci-ii",
@@ -10721,7 +10996,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "90",
-      "base_rate": "₱6.3238",
+      "base_rate": "₱8.8405",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -10774,14 +11049,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.4055,
         "avg_rate": 3.4281,
         "genmix_pct": 28.0,
         "annual_kwh": 37057210,
         "annual_cost": 127035548.36
-      }
+      },
+      "base_rate_prev": "₱6.3238",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 22024270,
+      "base_rate_with_adj": "₱8.8405",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "socoteco-ii",
@@ -10816,7 +11096,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 64,
       "captive_p5_mw": 4.88,
       "rank": "6",
-      "base_rate": "₱5.5798",
+      "base_rate": "₱5.6322",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -10959,14 +11239,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "August 2026",
+      "urr_month": "Aug 2026",
       "wesm_data": {
         "latest_rate": 6.958,
         "avg_rate": 5.4621,
         "genmix_pct": 16.4,
         "annual_kwh": 200493450.0,
         "annual_cost": 1095114259.5
-      }
+      },
+      "base_rate_prev": "₱5.5798",
+      "urr_month_prev": "August 2026",
+      "urr_kwh": 110335966,
+      "base_rate_with_adj": "₱5.6678",
+      "rate_source": "URR Aug 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "zaneco",
@@ -11001,7 +11286,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 96,
       "captive_p5_mw": 6.61,
       "rank": "50",
-      "base_rate": "₱5.3822",
+      "base_rate": "₱6.8645",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11108,14 +11393,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.6702,
         "avg_rate": 4.1803,
         "genmix_pct": 41.4,
         "annual_kwh": 159283590,
         "annual_cost": 665852996.78
-      }
+      },
+      "base_rate_prev": "₱5.3822",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 37051251,
+      "base_rate_with_adj": "₱7.9498",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cenpelco",
@@ -11150,7 +11440,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 83,
       "captive_p5_mw": 5.97,
       "rank": "10",
-      "base_rate": "₱5.8989",
+      "base_rate": "₱7.1525",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -11239,14 +11529,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱5.8989",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 63527673,
+      "base_rate_with_adj": "₱7.1279",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "iseco",
@@ -11281,7 +11576,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 22,
       "captive_p5_mw": 1.56,
       "rank": "61",
-      "base_rate": "₱5.3700",
+      "base_rate": "₱7.0998",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11388,14 +11683,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Mar 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.3108,
         "avg_rate": 4.6273,
         "genmix_pct": 37.9,
         "annual_kwh": 119804278,
         "annual_cost": 554371149.01
-      }
+      },
+      "base_rate_prev": "₱5.3700",
+      "urr_month_prev": "Mar 2025",
+      "urr_kwh": 40203233,
+      "base_rate_with_adj": "₱7.9143",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "neeco-ii-a1",
@@ -11430,7 +11730,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "53",
-      "base_rate": "₱4.1720",
+      "base_rate": "₱5.9386",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11483,14 +11783,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.6826,
         "avg_rate": 4.9452,
         "genmix_pct": 20.6,
         "annual_kwh": 96729500.0,
         "annual_cost": 478348015.01
-      }
+      },
+      "base_rate_prev": "₱4.1720",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 37289497,
+      "base_rate_with_adj": "₱5.8520",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (3 sources, 100.0% of kWh costed)"
     },
     {
       "id": "presco",
@@ -11525,7 +11830,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 6,
       "captive_p5_mw": 0.46,
       "rank": "109",
-      "base_rate": "₱4.9327",
+      "base_rate": "₱6.7246",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11578,14 +11883,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Aug 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.7293,
         "avg_rate": 4.2294,
         "genmix_pct": 53.9,
         "annual_kwh": 43320934.99,
         "annual_cost": 183220285.18
-      }
+      },
+      "base_rate_prev": "₱4.9327",
+      "urr_month_prev": "Aug 2025",
+      "urr_kwh": 11742112,
+      "base_rate_with_adj": "₱6.7065",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "quezelco-i",
@@ -11620,7 +11930,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "79",
-      "base_rate": "₱5.2612",
+      "base_rate": "₱4.7022",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11673,14 +11983,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Sep 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 3.8294,
         "avg_rate": 3.911,
         "genmix_pct": 39.9,
         "annual_kwh": 92971560,
         "annual_cost": 363612519.23
-      }
+      },
+      "base_rate_prev": "₱5.2612",
+      "urr_month_prev": "Sep 2025",
+      "urr_kwh": 12953692,
+      "base_rate_with_adj": "₱4.5512",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (3 sources, 100.0% of kWh costed)"
     },
     {
       "id": "sajelco",
@@ -11715,7 +12030,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "101",
-      "base_rate": "₱5.2880",
+      "base_rate": "₱7.5289",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11786,14 +12101,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Mar 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱5.2880",
+      "urr_month_prev": "Mar 2025",
+      "urr_kwh": 12182510,
+      "base_rate_with_adj": "₱7.5289",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (1 sources, 100.0% of kWh costed)"
     },
     {
       "id": "soreco-ii",
@@ -11828,7 +12148,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "83",
-      "base_rate": "₱4.7237",
+      "base_rate": "₱4.0817",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11899,14 +12219,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.502,
         "avg_rate": 3.856,
         "genmix_pct": 61.2,
         "annual_kwh": 131089300,
         "annual_cost": 505474914.14
-      }
+      },
+      "base_rate_prev": "₱4.7237",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 22032280,
+      "base_rate_with_adj": "₱6.1445",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (6 sources, 100.0% of kWh costed)"
     },
     {
       "id": "zameco-ii",
@@ -11941,7 +12266,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 34,
       "captive_p5_mw": 2.5,
       "rank": "85",
-      "base_rate": "₱5.4867",
+      "base_rate": "₱6.7527",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -11994,14 +12319,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Mar 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.9458,
         "avg_rate": 4.2855,
         "genmix_pct": 76.2,
         "annual_kwh": 137712290,
         "annual_cost": 590170825.27
-      }
+      },
+      "base_rate_prev": "₱5.4867",
+      "urr_month_prev": "Mar 2025",
+      "urr_kwh": 22206920,
+      "base_rate_with_adj": "₱6.7835",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (1 sources, 100.0% of kWh costed)"
     },
     {
       "id": "anteco",
@@ -12036,7 +12366,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "97",
-      "base_rate": "₱6.1949",
+      "base_rate": "₱5.6931",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -12143,14 +12473,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jun 2025",
+      "urr_month": "Aug 2026",
       "wesm_data": {
         "latest_rate": 5.9708,
         "avg_rate": 5.5526,
         "genmix_pct": 17.7,
         "annual_kwh": 25721610,
         "annual_cost": 142822021.5
-      }
+      },
+      "base_rate_prev": "₱6.1949",
+      "urr_month_prev": "Jun 2025",
+      "urr_kwh": 18826150,
+      "base_rate_with_adj": "₱8.3830",
+      "rate_source": "URR Aug 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "dorelco",
@@ -12185,7 +12520,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "93",
-      "base_rate": "₱5.5530",
+      "base_rate": "₱6.2026",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -12317,7 +12652,12 @@ window.RETAIL_MARKET_DATA = {
         "genmix_pct": 27.9,
         "annual_kwh": 39132840,
         "annual_cost": 265694468.71
-      }
+      },
+      "base_rate_prev": "₱5.5530",
+      "urr_month_prev": "Nov 2025",
+      "urr_kwh": 10929368,
+      "base_rate_with_adj": "₱6.1911",
+      "rate_source": "URR Nov 2025, Breakdown of Generation Charge (6 sources, 108.0% of kWh costed)"
     },
     {
       "id": "ileco-ii",
@@ -12352,7 +12692,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 22,
       "captive_p5_mw": 1.65,
       "rank": "33",
-      "base_rate": "₱6.2307",
+      "base_rate": "₱8.6426",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -12477,14 +12817,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 7.8475,
         "avg_rate": 5.2135,
         "genmix_pct": 34.9,
         "annual_kwh": 82477300,
         "annual_cost": 429991930.96999997
-      }
+      },
+      "base_rate_prev": "₱6.2307",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 28081099,
+      "base_rate_with_adj": "₱8.6546",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (7 sources, 100.0% of kWh costed)"
     },
     {
       "id": "noreco-i",
@@ -12519,7 +12864,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 13,
       "captive_p5_mw": 0.88,
       "rank": "46",
-      "base_rate": "₱5.7935",
+      "base_rate": "₱9.2254",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -12608,14 +12953,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.8186,
         "avg_rate": 4.9941,
         "genmix_pct": 40.4,
         "annual_kwh": 44233550,
         "annual_cost": 220907242.21
-      }
+      },
+      "base_rate_prev": "₱5.7935",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 12330776,
+      "base_rate_with_adj": "₱9.2700",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "norsamelco",
@@ -12799,7 +13149,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "98",
-      "base_rate": "₱5.7430",
+      "base_rate": "₱4.5148",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -12888,14 +13238,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 1.2081,
         "avg_rate": 4.7098,
         "genmix_pct": 4.0,
         "annual_kwh": 4239067,
         "annual_cost": 19965045.33
-      }
+      },
+      "base_rate_prev": "₱5.7430",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 19003193,
+      "base_rate_with_adj": "₱4.5042",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 90.3% of kWh costed)"
     },
     {
       "id": "socoteco-i",
@@ -12930,7 +13285,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 117,
       "captive_p5_mw": 8.35,
       "rank": "21",
-      "base_rate": "₱6.4341",
+      "base_rate": "₱7.8876",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -13109,14 +13464,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Nov 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 10.4704,
         "avg_rate": 4.8096,
         "genmix_pct": 26.1,
         "annual_kwh": 86429981,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱6.4341",
+      "urr_month_prev": "Nov 2025",
+      "urr_kwh": 39512290,
+      "base_rate_with_adj": "₱7.8995",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (8 sources, 100.0% of kWh costed)"
     },
     {
       "id": "fbpc",
@@ -13431,7 +13791,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 25,
       "captive_p5_mw": 1.85,
       "rank": "70",
-      "base_rate": "₱5.0058",
+      "base_rate": "₱5.2654",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -13520,14 +13880,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 4.9637,
         "avg_rate": 5.302,
         "genmix_pct": 13.6,
         "annual_kwh": 42417590,
         "annual_cost": 224899590.6
-      }
+      },
+      "base_rate_prev": "₱5.0058",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 30231043,
+      "base_rate_with_adj": "₱5.2125",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "bcez",
@@ -13903,7 +14268,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 3,
       "captive_p5_mw": 0.23,
       "rank": "57",
-      "base_rate": "₱6.2503",
+      "base_rate": "₱9.0877",
       "archetype": "Semi-Urban / Tourism / Agro",
       "top_suppliers": [
         {
@@ -14028,14 +14393,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "August 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 3.5716,
         "avg_rate": 4.5075,
         "genmix_pct": 12.5,
         "annual_kwh": 3993460,
         "annual_cost": 18000596.5
-      }
+      },
+      "base_rate_prev": "₱6.2503",
+      "urr_month_prev": "August 2026",
+      "urr_kwh": 12324683,
+      "base_rate_with_adj": "₱9.1235",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "cotelco",
@@ -14070,7 +14440,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "49",
-      "base_rate": "₱6.0392",
+      "base_rate": "₱7.4882",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -14231,14 +14601,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Apr 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 6.4712,
         "avg_rate": 4.4495,
         "genmix_pct": 25.7,
         "annual_kwh": 93224860,
         "annual_cost": 414803028.58
-      }
+      },
+      "base_rate_prev": "₱6.0392",
+      "urr_month_prev": "Apr 2025",
+      "urr_kwh": 34839618,
+      "base_rate_with_adj": "₱7.4705",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (10 sources, 103.7% of kWh costed)"
     },
     {
       "id": "clpc",
@@ -14273,7 +14648,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 54,
       "captive_p5_mw": 3.61,
       "rank": "40",
-      "base_rate": "₱3.8846",
+      "base_rate": "₱5.4055",
       "archetype": "Urban & Highly Industrialized",
       "top_suppliers": [
         {
@@ -14344,14 +14719,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Jul 2025",
+      "urr_month": "Sep 2026",
       "wesm_data": {
         "latest_rate": 3.551,
         "avg_rate": 3.5433,
         "genmix_pct": 46.7,
         "annual_kwh": 70931170,
         "annual_cost": 251330397.33
-      }
+      },
+      "base_rate_prev": "₱3.8846",
+      "urr_month_prev": "Jul 2025",
+      "urr_kwh": 25018583,
+      "base_rate_with_adj": "₱6.1540",
+      "rate_source": "URR Sep 2026, Breakdown of Generation Charge (6 sources, 100.8% of kWh costed)"
     },
     {
       "id": "zamcelco",
@@ -14499,7 +14879,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 0,
       "captive_p5_mw": 0.0,
       "rank": "142",
-      "base_rate": "₱3.9871",
+      "base_rate": "₱4.3048",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -14552,14 +14932,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Mar 2025",
+      "urr_month": "Apr 2026",
       "wesm_data": {
         "latest_rate": 3.9607,
         "avg_rate": 3.9895,
         "genmix_pct": 99.5,
         "annual_kwh": 136755050,
         "annual_cost": 545583371.77
-      }
+      },
+      "base_rate_prev": "₱3.9871",
+      "urr_month_prev": "Mar 2025",
+      "urr_kwh": 18762521,
+      "base_rate_with_adj": "₱4.3164",
+      "rate_source": "URR Apr 2026, Breakdown of Generation Charge (3 sources, 101.1% of kWh costed)"
     },
     {
       "id": "aurelco",
@@ -14594,7 +14979,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 1,
       "captive_p5_mw": 0.06,
       "rank": "103",
-      "base_rate": "₱6.4856",
+      "base_rate": "₱6.9296",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -14665,14 +15050,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.314,
         "avg_rate": 4.314,
         "genmix_pct": 5.0,
         "annual_kwh": 0,
         "annual_cost": 0
-      }
+      },
+      "base_rate_prev": "₱6.4856",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 9589944,
+      "base_rate_with_adj": "₱6.9387",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "scpc",
@@ -14783,7 +15173,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 11,
       "captive_p5_mw": 0.92,
       "rank": "102",
-      "base_rate": "₱4.9231",
+      "base_rate": "₱6.8100",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -14872,14 +15262,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "September 2026",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 4.1868,
         "avg_rate": 4.2531,
         "genmix_pct": 44.7,
         "annual_kwh": 49747350,
         "annual_cost": 211579786.885
-      }
+      },
+      "base_rate_prev": "₱4.9231",
+      "urr_month_prev": "September 2026",
+      "urr_kwh": 11109516,
+      "base_rate_with_adj": "₱6.8425",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (4 sources, 100.0% of kWh costed)"
     },
     {
       "id": "samelco-ii",
@@ -14914,7 +15309,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 5,
       "captive_p5_mw": 0.31,
       "rank": "91",
-      "base_rate": "₱5.4359",
+      "base_rate": "₱8.9612",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -15039,14 +15434,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Pro-rata capacity reduction entitlement when contestable customers switch to RCOA, GEOP, or RAP."
         }
       ],
-      "urr_month": "Dec 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 19.7859,
         "avg_rate": 4.5426,
         "genmix_pct": 24.1,
         "annual_kwh": 46234960,
         "annual_cost": 210026996.21
-      }
+      },
+      "base_rate_prev": "₱5.4359",
+      "urr_month_prev": "Dec 2025",
+      "urr_kwh": 12880047,
+      "base_rate_with_adj": "₱9.0009",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     },
     {
       "id": "surseco-i",
@@ -15081,7 +15481,7 @@ window.RETAIL_MARKET_DATA = {
       "captive_p5_eus": 22,
       "captive_p5_mw": 1.5,
       "rank": "110",
-      "base_rate": "₱6.1183",
+      "base_rate": "₱6.1242",
       "archetype": "Rural & Agricultural EC",
       "top_suppliers": [
         {
@@ -15152,14 +15552,19 @@ window.RETAIL_MARKET_DATA = {
           "carveout_detail": "Rigid Take-or-Pay (TOP) covenant without contestability reduction clause. Fixed capacity fees absorbed by remaining captive pool."
         }
       ],
-      "urr_month": "Aug 2025",
+      "urr_month": "Oct 2026",
       "wesm_data": {
         "latest_rate": 5.2979,
         "avg_rate": 9.8519,
         "genmix_pct": 3.1,
         "annual_kwh": 555350,
         "annual_cost": 5471230.72
-      }
+      },
+      "base_rate_prev": "₱6.1183",
+      "urr_month_prev": "Aug 2025",
+      "urr_kwh": 10350989,
+      "base_rate_with_adj": "₱6.0856",
+      "rate_source": "URR Oct 2026, Breakdown of Generation Charge (5 sources, 100.0% of kWh costed)"
     }
   ],
   "offgrid_exempt": [
@@ -16518,12 +16923,22 @@ window.RETAIL_MARKET_DATA = {
       "rap_members": 4997
     },
     "captive_market": {
-      "national_captive_wap": 6.845,
-      "luzon_captive_wap": 6.982,
-      "visayas_captive_wap": 6.421,
-      "mindanao_captive_wap": 6.154,
-      "period": "URR Filings (May–Sep 2026)",
-      "source": "ERC MOS-CMD Captive Filings"
+      "national_captive_wap": 8.2584,
+      "luzon_captive_wap": 8.6125,
+      "visayas_captive_wap": 7.5084,
+      "mindanao_captive_wap": 6.9679,
+      "period": "URR filings (Nov 2025–Oct 2026; newest usable month per utility)",
+      "source": "Monthly URR filings, Breakdown of Generation Charge (basic generation cost), kWh-weighted",
+      "previous": {
+        "national_captive_wap": 6.845,
+        "luzon_captive_wap": 6.982,
+        "visayas_captive_wap": 6.421,
+        "mindanao_captive_wap": 6.154,
+        "period": "URR Filings (May–Sep 2026)",
+        "source": "ERC MOS-CMD Captive Filings"
+      },
+      "rates_updated": "2026-12-10",
+      "rates_from_urr": 81
     },
     "spreads": {
       "crem_savings_vs_captive_pct": 14.8,
