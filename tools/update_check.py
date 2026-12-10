@@ -8,12 +8,12 @@ Nothing in data.js is overwritten: review the report, then update the source dat
 
 Usage (from the app folder):
     python3 tools/update_check.py "<URR master summary .md>" [--previous old/data.js]
-Default summary: ../../7. URR Data/urr_ongrid_markdown_2026/00_NATIONAL_ONGRID_URR_MASTER_SUMMARY_SEPTEMBER_2026.md
+Default summary: ../../21 URR Filings/urr_ongrid_markdown_2026/00_NATIONAL_ONGRID_URR_MASTER_SUMMARY_SEPTEMBER_2026.md
 """
 import json, os, re, sys, datetime
 
 APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT = os.path.join(APP, "..", "..", "7. URR Data", "urr_ongrid_markdown_2026",
+DEFAULT = os.path.join(APP, "..", "..", "21 URR Filings", "urr_ongrid_markdown_2026",
                        "00_NATIONAL_ONGRID_URR_MASTER_SUMMARY_SEPTEMBER_2026.md")
 BIG_CHANGE = 0.25  # flag rate moves above 25% for checking
 

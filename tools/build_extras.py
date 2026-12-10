@@ -3,7 +3,7 @@ Build extras.js for RetailMarket PH: threshold-impact data, trends, map addition
 bill-component shares and the switching guide.
 
 Usage (from the app folder):
-    python3 tools/build_extras.py            # reads ../../5. Supporting Files/Workbook/PSA_Master_Analysis_...xlsx
+    python3 tools/build_extras.py            # reads ../../29 Supporting Files/Workbook/PSA_Master_Analysis_...xlsx
     python3 tools/build_extras.py "<other workbook or pre-extracted .json>"
 
 The workbook is the source of truth for impairment figures (sheet
@@ -89,7 +89,7 @@ def parse_sens(sens):
     return out
 
 def main():
-    wb = os.path.join(APP, "..", "..", "5. Supporting Files", "Workbook", "PSA_Master_Analysis_ERC_DDP_and_RCOA_Impairment_2025.xlsx")
+    wb = os.path.join(APP, "..", "..", "29 Supporting Files", "Workbook", "PSA_Master_Analysis_ERC_DDP_and_RCOA_Impairment_2025.xlsx")
     src = sys.argv[1] if len(sys.argv) > 1 else (wb if os.path.exists(wb) else os.path.join(APP, "..", "3. Working Files", "_build", "imp.json"))
     rows, sens = load_impact(src)
     s = open(os.path.join(APP, "data.js")).read()
